@@ -19,7 +19,7 @@ A simple yet powerful command-line contact management system built with Python. 
 ### Quick Start
 Clone the repository:
 ```bash```
-```git clone https://github.com/yourusername/contact-manager.git```
+```git clone https://github.com/ArslanTanveerr/Contact-Management.System.git```
 ```cd contact-manager```
 
 ## 📋 Usage
