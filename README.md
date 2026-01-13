@@ -1,17 +1,17 @@
-# 📞 Contact Management System
+#  Contact Management System
 
 A simple yet powerful command-line contact management system built with Python. This application allows you to store, manage, and organize your contacts efficiently with a JSON-based storage system.
 
-## ✨ Features
-- 📝 **Add Contacts:** Store new contacts with name and phone number
-- 🗑️ **Delete Contacts:** Remove unwanted contacts easily
-- 👀 **View All Contacts:** Display all saved contacts in a clean format
-- 🔍 **Search Contacts:** Quickly find specific contacts by name
-- ✏️ **Update Contacts:** Modify existing contact information
-- 💾 **Persistent Storage:** All data is saved in a JSON file for persistence
-- 🔄 **Default Contacts:** Comes with essential emergency contacts pre-loaded
+##  Features
+-  **Add Contacts:** Store new contacts with name and phone number
+-  **Delete Contacts:** Remove unwanted contacts easily
+-  **View All Contacts:** Display all saved contacts in a clean format
+-  **Search Contacts:** Quickly find specific contacts by name
+-  **Update Contacts:** Modify existing contact information
+-  **Persistent Storage:** All data is saved in a JSON file for persistence
+-  **Default Contacts:** Comes with essential emergency contacts pre-loaded
 
-## 🚀 Installation & Setup
+##  Installation & Setup
 
 ### Prerequisites
 - Python 3.x installed on your system
@@ -22,7 +22,7 @@ Clone the repository:
 ```git clone https://github.com/ArslanTanveerr/Contact-Management.System.git```
 ```cd contact-manager```
 
-## 📋 Usage
+##  Usage
 Main Menu Options
 
 - Contact Management System
